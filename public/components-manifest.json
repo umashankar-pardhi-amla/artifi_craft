@@ -1,0 +1,41 @@
+{
+  "components": [
+    {
+      "name": "Text",
+      "path": "../src/components/BaseComponents",
+      "export": "Text",
+      "category": "basic"
+    },
+    {
+      "name": "Container",
+      "path": "../src/components/BaseComponents",
+      "export": "Container",
+      "category": "layout"
+    },
+    {
+      "name": "Button",
+      "path": "../src/components/BaseComponents",
+      "export": "Button",
+      "category": "basic"
+    },
+    {
+      "name": "Card",
+      "path": "../src/components/DynamicComponents",
+      "export": "Card",
+      "category": "content"
+    },
+    {
+      "name": "Image",
+      "path": "../src/components/DynamicComponents",
+      "export": "Image",
+      "category": "media"
+    },
+    {
+      "name": "Video",
+      "path": "../src/components/DynamicComponents",
+      "export": "Video",
+      "category": "media"
+    }
+  ]
+}
+
